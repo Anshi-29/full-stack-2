@@ -1,7 +1,8 @@
 function Image() {
   return (
     <img 
-      src="https://picsum.photos/300/200" 
+      src="https://via.nplaceholder.com/300x200
+" 
       loading="lazy"
       alt="Lazy loaded image"
     />

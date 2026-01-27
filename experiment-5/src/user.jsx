@@ -1,7 +1,7 @@
 function User() {
   return (
     <div>
-      <h1>User name is Sharath </h1>
+      <h1>User name is Himanshi gaur </h1>
     </div>
   );
 }
